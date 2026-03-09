@@ -115,4 +115,4 @@ muc/
 
 ---
 
-*Last updated: 2026-03-01. Update this file whenever the project structure, tooling, or conventions change.*
+*Last updated: 2026-03-09. Update this file whenever the project structure, tooling, or conventions change.*
